@@ -1,4 +1,4 @@
-# Descargador de facturas por CDC (SIFEN)
+# Descargas masivas CDC (SIFEN)
 
 Página web que lee un Excel con CDC de facturas electrónicas de Paraguay y descarga
 cada factura en PDF (KUDE) en un ZIP. Funciona entera en el navegador: el Excel no
